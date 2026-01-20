@@ -1,0 +1,29 @@
+img{
+    width:150px;
+    height:150px;
+    float:left;
+}
+a{
+    text-align:center;
+    border:2px solid black;
+    margin:30px;
+    padding:20px;
+    text-decoration:none;
+    background-color:pink;
+    font-size:25px;
+}
+.main{
+    background-color:red;
+}
+h1,h2,p{
+    color:white;
+}
+.navbel{
+    background-color:powderblue;
+}
+.doc{
+    border:2px solid black;
+    padding:10px;
+    margin:20px;
+    background-color:black;
+}
